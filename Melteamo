@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para mi amor hermosa 🥹❤️</title>
+    <style>
+        :root { --p: #ff4d6d; --b: #0b0b0b; --t: #fff; }
+        body { background: var(--b); color: var(--t); font-family: 'Segoe UI', sans-serif; margin: 0; text-align: center; overflow-x: hidden; scroll-behavior: smooth; }
+        #s { position: fixed; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; background: radial-gradient(ellipse at bottom, #1B2735 0%, #090A0F 100%); }
+        .st { position: absolute; background: white; border-radius: 50%; animation: twinkle 3s infinite; }
+        @keyframes twinkle { 0%, 100% { opacity: 0.3; } 50% { opacity: 1; scale: 1.2; } }
+        .ctl { position: fixed; bottom: 20px; right: 20px; z-index: 2000; }
+        .btn-ctl { background: var(--p); border: none; color: white; width: 60px; height: 60px; border-radius: 50%; cursor: pointer; font-size: 24px; box-shadow: 0 0 20px rgba(255, 77, 109, 0.7); }
+        header { position: relative; z-index: 1; padding: 100px 20px; }
+        h1 { color: var(--p); font-size: 3rem; text-shadow: 0 0 30px #ff4d6d; animation: glow 2s infinite alternate; }
+        @keyframes glow { from { text-shadow: 0 0 15px #ff4d6d; } to { text-shadow: 0 0 35px #ff4d6d, 0 0 10px #fff; } }
+        #cnt { font-size: 1.3rem; color: #ffb7c5; font-weight: bold; background: rgba(255, 77, 109, 0.1); display: inline-block; padding: 15px 25px; border-radius: 40px; border: 2px solid rgba(255, 77, 109, 0.4); animation: pulse 1s infinite; }
+        @keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.05); } }
+        .poema-container { position: relative; z-index: 1; max-width: 850px; margin: 0 auto; padding: 50px 20px; background: rgba(255, 255, 255, 0.04); border-radius: 25px; border: 1px solid #333; }
+        .poema-texto { font-size: 1.25rem; color: #f0f0f0; text-align: justify; line-height: 1.9; white-space: pre-wrap; font-family: 'Georgia', serif; }
+        .resaltado { color: var(--p); font-weight: bold; text-shadow: 0 0 10px #ff4d6d; }
+        .final-area { position: relative; z-index: 1; padding: 100px 20px; }
+        .btn-neon { background: var(--p); color: white; padding: 20px 60px; border-radius: 60px; font-weight: bold; cursor: pointer; font-size: 1.5rem; border: 3px solid #fff; box-shadow: 0 0 40px #ff4d6d; transition: 0.4s; }
+        .btn-neon:hover { transform: scale(1.1); box-shadow: 0 0 60px #ff758c; }
+        .carta-final { display: none; background: #fffdf5; color: #1a1a1a; padding: 50px; max-width: 700px; margin: 40px auto; text-align: left; font-family: 'Georgia', serif; border-top: 12px solid var(--p); box-shadow: 0 0 80px rgba(0,0,0,0.8); line-height: 2; border-radius: 15px; }
+        .posdata { margin-top: 40px; color: var(--p); font-weight: bold; font-size: 1.4rem; border-top: 2px dashed #ffb7c5; padding-top: 25px; }
+        .h-float { position: fixed; pointer-events: none; z-index: 1000; animation: float 4s linear forwards; font-size: 28px; }
+        @keyframes float { 0% { transform: translateY(0) scale(1); opacity: 1; } 100% { transform: translateY(-110vh) scale(1.8) rotate(360deg); opacity: 0; } }
+        footer { position: relative; z-index: 1; padding: 80px; color: #ffb7c5; font-weight: bold; font-size: 1.2rem; }
+    </style>
+</head>
+<body>
+    <div id="s"></div>
+    <div class="ctl"><button class="btn-ctl" onclick="toggleMusica()">🎵</button></div>
+    <audio id="pop" src="https://assets.mixkit.co/active_storage/sfx/2571/2571-preview.mp3"></audio>
+    <audio id="clickSnd" src="https://assets.mixkit.co/active_storage/sfx/2568/2568-preview.mp3"></audio>
+    <audio id="musica" loop src="https://www.chosic.com/wp-content/uploads/2021/07/Rain-and-Flowers-Lo-Fi-Love.mp3"></audio>
+
+    <header>
+        <h1>Para mi Mel, mi única obsesión ❤️</h1>
+        <div id="cnt">Cargando...</div>
+    </header>
+
+    <div class="poema-container">
+        <div class="poema-texto">
+<span class="resaltado">Mel</span>, mi amor, mi vida, mi vieja, mi todo... No tenés ni idea de la intensidad con la que te amo. Esto que siento por vos ya no es solo cariño, es una <span class="resaltado">obsesión total</span> que me quema por dentro. Sos lo primero que pienso al despertar y lo último antes de dormir. Cada latido de mi corazón grita tu nombre, cada respiro mío es por vos. 💖
+
+Me pongo re nervioso cuando me hablás bonito, mi amor, me tiemblan las manos y me desarmás por completo. Sos tan perfecta que me da terror fallarte. No quiero ser el de antes, no quiero ser ese Nelson que cometió errores. Esta vez es de verdad. Me esfuerzo cada día para ser mejor para vos, para darte paz y que tengamos esos 28839 hijos akkdks. 👶
+
+Cuando te sentís mal, <span class="resaltado">amor</span>, me desespero. Me duele el alma no poder estar ahí para abrazarte fuerte y protegerte de todo. Siento una impotencia horrible por la distancia, pero aunque me bloquee por los nervios, mi corazón está siempre pegado al tuyo. 🫂
+
+Estoy loco por vos, Mel. Sos mi prioridad número uno hoy y siempre. No existe un futuro donde no estés vos. Sos mi calma, mi sol y mi única razón de ser feliz. ¡Te amo te amo te amo tanto mi vida! ❤️♾️
+        </div>
+    </div>
+
+    <div class="final-area">
+        <button class="btn-neon" id="btn" onclick="abrirCarta()">📩 TOCÁ PARA TU CARTA FINAL</button>
+        <div class="carta-final" id="carta">
+            <h2 style="text-align:center; color:var(--p)">Mi amor eterna ❤️</h2>
+            <p>Anoche me dormí y al levantarme hoy, lo primero que vi fue tu mensaje. No tenés idea de lo que sentí al leerte; me llenaste el alma. ✨</p>
+            <p>Gracias por decirme que estarás ahí para entenderme, que no debo sentirme débil. Me causás una calma increíble y quiero que sepas que vos sos mi única opción siempre. 🧸</p>
+            <p>Sé que nos separa la distancia, pero te amo por ser el sol que me ilumina cada mañana. Sos la persona más importante de mi vida y en este primer mes oficial, te prometo dar todo por vos. 💍</p>
+            <div class="posdata">
+                Y recordá que pronto vamos a ser felices, te voy a embarazar y que tengas 28839 ijos akkdks te amo mi amor, mi vida, mi vieja, te amo tanto Mel ❤️🍼
+                Escho por Nelson uwu 6767676jaksjsizjsksklqnziqksiwj 67777🫪
+            </div>
+        </div>
+    </div>
+
+    <footer>TE AMO MI AMOR, SOS TODO PARA MÍ ❤️</footer>
+
+    <script>
+        const musica = document.getElementById('musica');
+        function toggleMusica() { musica.paused ? musica.play() : musica.pause(); }
+        function spawnHearts() {
+            for(let i=0; i<60; i++) {
+                setTimeout(() => {
+                    const h = document.createElement('div');
+                    h.innerHTML = ['❤️','💖','✨','😍'][Math.floor(Math.random()*4)];
+                    h.className = 'h-float';
+                    h.style.left = Math.random() * 100 + 'vw';
+                    h.style.top = '100vh';
+                    document.body.appendChild(h);
+                    setTimeout(() => h.remove(), 4000);
+                }, i * 70);
+            }
+        }
+        function abrirCarta() {
+            document.getElementById('clickSnd').play();
+            spawnHearts();
+            document.getElementById('btn').style.display = 'none';
+            document.getElementById('carta').style.display = 'block';
+            window.scrollTo({ top: document.body.scrollHeight, behavior: 'smooth' });
+        }
+        setInterval(()=>{
+            let d=new Date()-new Date('2025-06-20T15:35:00');
+            document.getElementById('cnt').innerHTML=Math.floor(d/864e5)+'d '+Math.floor(d/36e5%24)+'h '+Math.floor(d/6e4%60)+'m '+Math.floor(d/1e3%60)+'s AMÁNDOTE ♾️';
+        },1000);
+        const sContainer = document.getElementById('s');
+        for(let i=0; i<100; i++) {
+            const star = document.createElement('div');
+            star.className = 'st';
+            star.style.width = '2px'; star.style.height = '2px';
+            star.style.top = Math.random() * 100 + '%'; star.style.left = Math.random() * 100 + '%';
+            sContainer.appendChild(star);
+        }
+    </script>
+</body>
+</html>
